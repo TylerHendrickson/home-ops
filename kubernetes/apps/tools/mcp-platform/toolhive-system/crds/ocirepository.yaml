@@ -10,6 +10,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 0.67.1
-    digest: sha256:80c64dd1e07b8adfc41b19164d7e96d87bfe1afef666b9c9e86ad03684b662e0
+    tag: 0.77.0
+    digest: sha256:f79350c4311e8e1cc258ca4e6de64f395bea98ba15483b111ff4065b131d2638
   url: oci://ghcr.io/stacklok/toolhive/toolhive-operator-crds
