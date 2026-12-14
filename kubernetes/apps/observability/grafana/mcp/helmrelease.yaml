@@ -24,6 +24,10 @@ spec:
       apiKeySecret:
         name: grafana-mcp-secret
         key: token
+    serverAuth:
+      tokenSecret:
+        name: grafana-mcp-server-auth
+        key: token
     disableWrite: true # Needs corresponding GrafanaServiceAccount role
     disabledCategories: []
     extraArgs:
@@ -38,11 +42,6 @@ spec:
     ingress:
       enabled: true
       className: internal
-      annotations:
-        nginx.ingress.kubernetes.io/auth-type: basic
-        nginx.ingress.kubernetes.io/auth-secret: grafana-mcp-basic-auth
-        nginx.ingress.kubernetes.io/auth-secret-type: auth-file
-        nginx.ingress.kubernetes.io/auth-realm: grafana-mcp
       hosts:
         - host: &host "grafana-mcp.int.${SECRET_DOMAIN}"
           paths:
