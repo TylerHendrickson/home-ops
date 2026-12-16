@@ -6,14 +6,9 @@ metadata:
   name: k8s-gateway
 spec:
   interval: 30m
-  chart:
-    spec:
-      chart: k8s-gateway
-      version: 2.4.0
-      sourceRef:
-        kind: HelmRepository
-        name: k8s-gateway
-        namespace: flux-system
+  chartRef:
+    kind: OCIRepository
+    name: k8s-gateway
   maxHistory: 2
   install:
     remediation:
@@ -28,6 +23,7 @@ spec:
     fullnameOverride: k8s-gateway
     domain: "${SECRET_DOMAIN}"
     ttl: 1
+    watchedResources: ["Ingress", "Service"]
     service:
       type: LoadBalancer
       port: 53
