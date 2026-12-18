@@ -11,6 +11,6 @@ spec:
     operation: copy
   ref:
     # renovate: datasource=docker depName=ghcr.io/grafana-community/helm-charts/grafana-mcp
-    tag: 0.41.0
-    digest: sha256:1078247f39c50e81eda65651e6e0519bb3ce92326e678cb10fe1917bb920bd06
+    tag: 0.47.0
+    digest: sha256:d2d601b4f111682ad03eb18fa5e8205718f877a1400ab81cf2b15ca416a0af7e
   url: oci://ghcr.io/grafana-community/helm-charts/grafana-mcp
