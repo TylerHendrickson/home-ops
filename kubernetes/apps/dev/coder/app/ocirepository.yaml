@@ -10,6 +10,6 @@ spec:
     mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
     operation: copy
   ref:
-    tag: 2.40.0
-    digest: sha256:66acc2a81e5d8edb6f51553b935c3e5f73799d3001adc1d56546c221bbdb881b
+    tag: 2.40.4
+    digest: sha256:1cf38f9f2082c16bf168697193b9e9d92e96144a5874a65c18419c0987f194dd
   url: oci://ghcr.io/coder/chart/coder
